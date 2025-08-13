@@ -1,0 +1,133 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom, #fff1eb, #ace0f9);
+  background-size: cover;
+  padding: 5%;
+}
+
+.heading {
+  font-family: 'Bree Serif';
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #1e293b;
+  border-radius: 8px;
+}
+
+.search-bar {
+  font-family: 'Roboto';
+  font-weight: 400;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  width: 90%;
+  height: 100%;
+}
+
+.search-icon {
+  width: 10%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.tabsList-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0 0; /* Add spacing if needed */
+}
+
+.no-apps-message {
+  margin-top: 10vh;
+  color: #000000;
+  font-family: "Bree Serif";
+  align-items: center;
+}
+.app-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px; /* Creates consistent spacing */
+  padding: 0;
+  list-style-type: none;
+}
+
+@media (max-width: 767px) {
+  .heading {
+    font-size: 10vw;
+  }
+
+  .search-container {
+    padding: 1%;
+    height: 7vh;
+    width: 70vw;
+    margin-bottom: 5%;
+  }
+
+  .search-bar {
+    padding: 3%;
+    padding-left: 5%;
+    font-size: 4vw;
+  }
+  .tabsList-container {
+    width: 70vw;
+  }
+  .app-list-container {
+    width: 80vw;
+  }
+  .no-apps-message{
+    font-size: 5vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .heading {
+    font-size: 6vw;
+  }
+
+  .search-container {
+    height: 7vh;
+    width: 60vw;
+    margin-bottom: 5%;
+  }
+
+  .search-bar {
+    padding: 4%;
+    padding-left: 5%;
+    font-size: 2vw;
+  }
+  .search-icon {
+    padding: 1%;
+  }
+  .tabsList-container {
+    width: 60vw;
+  }
+  .app-list-container {
+    width: 70vw;
+  }
+  .no-apps-message{
+    font-size: 4vw;
+  }
+}

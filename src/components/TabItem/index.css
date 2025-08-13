@@ -1,0 +1,37 @@
+/* Write your CSS here */
+.list-tab-container {
+  width: 100%;
+}
+
+.text {
+  background: none;
+  border: none;
+  font-family: 'Roboto';
+  font-size: 4vw; /* Or fixed size like 16px */
+  color: #7e858e;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent; /* Reserve space */
+  flex-grow: 1;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.selected-tab {
+  color: #2563eb;
+  font-family: 'Roboto';
+  font-weight: 700;
+  text-decoration: underline solid #2563eb 2px;
+}
+
+@media (max-width: 767px) {
+  .text {
+    font-size: 4vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .text {
+    font-size: 3vw;
+  }
+}
